@@ -921,6 +921,7 @@
 
 ## others 
 
+- [kenn-io/agentsview](https://github.com/kenn-io/agentsview) - Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents.
 - [dasniko/keycloak-image](https://github.com/dasniko/keycloak-image) - Keycloak Community LTS Container Images. Publishing the old stuff, Keycloak is no more publishing...
 - [simonw/showboat](https://github.com/simonw/showboat) - Create executable documents that demonstrate an agent's work
 - [bluedynamics/zodb-s3blobs](https://github.com/bluedynamics/zodb-s3blobs) - Store ZODB blobs in S3-compatible object storage.
